@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CyberShield ELITE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<div class="dashboard">
+
+    <h1>🛡 CyberShield ELITE</h1>
+
+    <div class="controls">
+        <button onclick="toggleTheme()">🎨 Toggle Theme</button>
+        <button onclick="simulateAttack()">⚔ Simulate Attack</button>
+        <button onclick="downloadPDF()">📄 Export PDF</button>
+    </div>
+
+    <!-- Breach Checker -->
+    <div class="card">
+        <h2>🌐 Email Breach Check</h2>
+        <input type="email" id="emailInput" placeholder="Enter Email">
+        <button onclick="checkBreach()">Check Breach</button>
+        <div id="breachResult"></div>
+    </div>
+
+    <!-- Secure Password -->
+    <div class="card">
+        <h2>🔐 Secure Password Analyzer</h2>
+        <input type="password" id="password" placeholder="Enter Password">
+        <div id="strength"></div>
+        <div id="hashPreview"></div>
+    </div>
+
+    <!-- Attack Simulation -->
+    <div class="card">
+        <h2>⚔ Attack Simulation</h2>
+        <div id="attackBox"></div>
+    </div>
+<div class="card">
+    <h2>🧠 AI Password Suggestions</h2>
+    <div id="aiSuggestions"></div>
+</div>
+
+<div class="card">
+    <h2>📊 Entropy Graph</h2>
+    <canvas id="entropyChart"></canvas>
+</div>
+
+<div class="card">
+    <h2>🔥 Login Attempt Heatmap</h2>
+    <canvas id="heatmapCanvas"></canvas>
+</div>
+
+<div class="card">
+    <h2>👨‍💻 Admin Analytics Panel</h2>
+    <div id="adminPanel"></div>
+</div>
+
+<input type="password" id="confirmPassword" placeholder="Confirm Password">
+<div id="confirmStatus"></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
